@@ -1,0 +1,42 @@
+/* Shared base layout + CSS variable bindings */
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Arial,sans-serif}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer;color:inherit;border:0;background:none}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+a{color:var(--accent)}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:12px;padding:14px 24px}
+.brand{font:700 26px Georgia,serif;letter-spacing:-1px;margin-right:auto;color:var(--accent)}
+.navlinks{display:flex;gap:6px;align-items:center}
+.navlinks button,.mobile button{padding:10px 14px;border-radius:30px;color:var(--muted)}
+.navlinks button.active,.mobile button.active{background:var(--soft);color:var(--accent);font-weight:650}
+.primary,.secondary{padding:11px 18px;border-radius:14px;font-weight:600}
+.primary{background:var(--cta);color:var(--cta-ink)}
+.secondary{background:var(--soft);color:var(--accent)}
+.mobile{display:none}
+.wrap{max-width:1200px;margin:auto;padding:0 24px 64px}
+.hero{text-align:center;padding:60px 0 32px}
+.eyebrow,.tag{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;color:var(--accent)}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:500;color:var(--ink)}
+h1{font-size:clamp(42px,7vw,80px);line-height:1.04;letter-spacing:-.04em;margin:16px 0}
+h2{font-size:clamp(26px,3.5vw,38px);letter-spacing:-1px;margin:28px 0 12px}
+h3{font-size:22px;line-height:1.2;margin:8px 0}
+p{color:var(--muted);line-height:1.55}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px;margin:18px 0}
+.between{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.field{display:block;margin:12px 0;font-weight:600;font-size:14px;color:var(--ink)}
+.field input,.field select,.field textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)}
+.field textarea{min-height:80px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--accent)}
+dialog{width:min(94vw,520px);border:1px solid var(--line);border-radius:24px;padding:24px;color:var(--ink);background:var(--bg);max-height:90vh;overflow:auto}
+dialog::backdrop{background:#00000066}
+.close{font-size:22px;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--accent)}
+.footer{text-align:center;color:var(--muted);font-size:13px;padding:24px}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:20px;z-index:20;max-width:90vw;text-align:center}
+.hide{display:none!important}
+@media(max-width:620px){.navlinks{display:none}.mobile{display:flex;overflow:auto;gap:4px;padding:0 12px 8px;white-space:nowrap}.nav{padding:10px 16px}.wrap{padding:0 16px 35px}.panel{padding:16px}}

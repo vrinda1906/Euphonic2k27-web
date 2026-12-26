@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Euphonic2k27 | College Fest</title>
+<link rel="stylesheet" href="./shared/theme.css">
+<link rel="stylesheet" href="./assets/web.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <button class="brand" id="brand" onclick="go('home')">Euphonic2k27</button>
+    <nav class="navlinks" id="desktop"></nav>
+    <button class="primary" id="account" onclick="authForm()">Sign in</button>
+  </div>
+  <nav class="mobile" id="mobile"></nav>
+</header>
+<main class="wrap" id="main"></main>
+<footer class="footer" id="footer"></footer>
+<dialog id="modal">
+  <div class="between"><span class="eyebrow" id="modalLabel"></span><button class="close" onclick="modal.close()" aria-label="Close">×</button></div>
+  <div id="modalBody"></div>
+</dialog>
+<div id="toast" class="hide" role="status"></div>
+<script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore-compat.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.4/build/qrcode.min.js"></script>
+<script src="./shared/config.js"></script>
+<script src="./assets/app.js"></script>
+</body>
+</html>

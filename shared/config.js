@@ -13,10 +13,10 @@ window.EUPHONIC_CONFIG = {
   },
 
   firebase: {
-    apiKey: "YOUR_FIREBASE_API_KEY",
-    authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-    projectId: "YOUR_PROJECT_ID",
-    appId: "YOUR_APP_ID"
+    apiKey: "AIzaSyDoZ0vm4p17bcyU0qvrQwLrgH-DKm46M7o",
+    authDomain: "euphonic2k27.firebaseapp.com",
+    projectId: "euphonic2k27",
+    appId: "1:876244310695:web:cf73bc968a1ccb3a461982"
   },
 
   // Theme tokens — swap hex codes anytime without touching HTML/JS logic
